@@ -1,0 +1,10 @@
+{
+  "audited_at": "2026-08-31",
+  "file": "Panico.mp3",
+  "status": "legacy-quarantined",
+  "runtime_referenced": false,
+  "neural_tts_certified": false,
+  "n3_action": "archive-in-place",
+  "reason": "Arquivo não referenciado no runtime público e sem necessidade funcional confirmada. Mantido somente como patrimônio histórico; não deve ser reutilizado por novas páginas.",
+  "promotion_rule": "Qualquer reutilização exige fonte textual validada e regeneração N3-C antes de publicação."
+}
