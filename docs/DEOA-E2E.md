@@ -28,3 +28,6 @@ A plataforma não transmite exercícios. Os IDs de módulos são gravados apenas
 - Lighthouse mobile alvo ≥95 por categoria; resultados reais devem ser reportados. WCAG 2.2 AA requer auditoria manual e automatizada; não presumir certificação.
 - Teste pós-publicação da URL e links.
 - Revisão final de conteúdo pelo responsável, antes de homologação definitiva.
+
+## Evidência de regressão
+Execução de referência: https://github.com/ricmurtapsicologia/altaperformance/actions/runs/52059369438 — 22 verificações E2E aprovadas, Lighthouse mobile 100 em Performance, Accessibility, Best Practices e SEO; LCP laboratório 1,9 s, CLS 0, TBT 0 ms. npm install reportou zero vulnerabilidades conhecidas para aquela resolução de dependências. Capturas desktop/móvel revisadas: ajuste final de enquadramento das capas e grade do laboratório, sujeito à reexecução de todos os gates no commit final. Os resultados de laboratório não equivalem a certificação WCAG ou métricas de campo.
