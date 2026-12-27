@@ -1,0 +1,13 @@
+{
+  "name": "performance-sustentavel",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "check": "node --check assets/content.js && node --check assets/app.js && node tests/static.cjs",
+    "test": "node tests/smoke.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.51.1",
+    "lighthouse": "12.3.0"
+  }
+}
